@@ -1,0 +1,6 @@
+bin_san
+bin_vg
+*.out
+*.exe
+*.o
+.vscode/
